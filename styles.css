@@ -7,12 +7,20 @@ body {
 
 a {
     text-decoration: none;
+    color: #e5e7eb;
+    font-size: 18px;
 }
 
 .header {
     display: flex;
     justify-content: space-between;
     padding: 10px 150px;
+    background-color: #1f2937;
+}
+
+.header-logo {
+    font-size: 24px;
+    color: #f9faf8;
 }
 .header-links {
     list-style-type: none;
