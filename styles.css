@@ -38,13 +38,54 @@ a {
     justify-content: center;
     align-items: center;
     padding: 7% 13%;
+    background-color: #1f2937;
 }
 
 .hero-container {
     display: flex;
     box-sizing: border-box;
-    align-items: center;
-    flex-basis: 95%;
-    height: 300px;
+    flex-basis: 80%;
+    height: 250px;
+    gap: 30px;
 }
 
+.hero-info {
+    display: flex;
+    flex-direction: column;
+    flex-basis: 50%;
+    gap: 10px;
+}
+
+.hero-header {
+    text-align: start;
+    font-size: 48px;
+    font-weight: 900;
+    color: #f9faf8;
+    margin: 0px;
+}
+
+.hero-subtext {
+    display: flex;
+    font-weight: 18px;
+    color: #E5E7EB;
+    margin: 0px;
+}
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-basis: 50%;
+    height: 100%;
+    color: #E5E7EB;
+    background-color: rgba(255, 255, 255, 0.477);
+}
+
+.hero-info > .sign-up-button {
+    background-color: #3882f6;
+    text-align: center;
+    width: 100px;
+    height: 30px;
+    color: #E5E7EB;
+    border-radius: 5px;
+}
