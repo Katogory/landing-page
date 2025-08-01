@@ -15,7 +15,7 @@ a {
 .header {
     display: flex;
     justify-content: space-between;
-    padding: 10px 5%;
+    padding: 15px 10%;
     background-color: #1f2937;
     align-items: center;
 }
@@ -24,6 +24,7 @@ a {
     font-size: 24px;
     color: #f9faf8;
 }
+
 .header-links {
     list-style-type: none;
     display: flex;
@@ -31,3 +32,19 @@ a {
     padding: 0;
     gap: 20px;
 }
+
+.hero-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 7% 13%;
+}
+
+.hero-container {
+    display: flex;
+    box-sizing: border-box;
+    align-items: center;
+    flex-basis: 95%;
+    height: 300px;
+}
+
