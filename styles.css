@@ -81,11 +81,14 @@ a {
     background-color: rgba(255, 255, 255, 0.477);
 }
 
+.sign-up-button {
+    width: 100px;
+    height: 30px;
+}
+
 .hero-info > .sign-up-button {
     background-color: #3882f6;
     text-align: center;
-    width: 100px;
-    height: 30px;
     color: #E5E7EB;
     border-radius: 5px;
 }
