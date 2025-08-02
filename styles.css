@@ -141,3 +141,22 @@ a {
 .info-subtext {
     text-align: center;
 }
+
+.quote-section {
+    background-color: #E5E7EB;
+    padding: 100px 380px;
+}
+
+.quote {
+    font-size: 36px;
+    font-style: italic;
+    font-weight: lighter;
+    color: #1f2937;
+    margin: 0px;
+}
+
+.quote-author {
+    margin: 0px;
+    text-align: end;
+    font-size: 24px;
+}
