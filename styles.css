@@ -160,3 +160,39 @@ a {
     text-align: end;
     font-size: 24px;
 }
+
+.sign-up-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 150px;
+}
+
+.sign-up-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-basis: 70%;
+    height: 180px;
+    background-color: #3882f6;
+    border-radius: 10px;
+}
+
+.sign-up-info {
+    color: white;
+}
+
+.sign-up-header {
+    margin: 0px;
+}
+
+.sign-up-subtext {
+    margin: 0px;
+}
+
+.sign-up-container > .sign-up-button {
+    color: white;
+    background-color: #3882f6;
+    border-color: white;
+    border-style: solid;
+}
